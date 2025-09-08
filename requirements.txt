@@ -1,0 +1,43 @@
+# Core ML and 3D Processing
+torch>=2.0.0
+transformers>=4.30.0
+open3d>=0.17.0
+trimesh>=3.20.0
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Point-E and Hugging Face
+point-e
+diffusers
+accelerate
+
+# Backend API
+fastapi>=0.100.0
+uvicorn[standard]>=0.22.0
+python-multipart
+pydantic>=2.0.0
+
+# 3D Mesh Processing
+pymeshlab
+scikit-image
+
+# Database
+sqlalchemy>=2.0.0
+# sqlite3 is included in Python standard library
+
+# Utilities
+python-dotenv
+requests
+Pillow>=9.5.0
+aiofiles
+psutil
+
+# Geometric Processing
+shapely>=2.0.0
+matplotlib
+plotly
+
+# Optional GPU acceleration
+# --extra-index-url https://download.pytorch.org/whl/cu118
+# torch>=2.0.0+cu118
+# torchvision>=0.15.0+cu118
